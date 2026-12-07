@@ -7,6 +7,10 @@ out/
 *.mp4
 *.png
 
+# 但仓库要展示的预览素材例外
+!assets/*.mp4
+!assets/**/*.png
+
 # 配音与音轨（含克隆声线，不入库）
 public/audio/
 
